@@ -1,0 +1,115 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 8px 10px;
+    background: #f0f3f7;
+
+}
+
+.linkla {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+    margin-left: 1000px;
+}
+
+.linkla a {
+    text-decoration: none;
+    color: #83888F;
+;
+    font-size: 16px;
+}
+
+
+.linkla a::after {
+    width: 0;
+    height: 2px;
+    background: #ff785a;
+    transition: 0.3s;
+}
+
+.linkla a:hover {
+    color: #333D4B;
+;
+}
+
+.ism {
+    margin-left: 1  0px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #333D4B;
+}  
+
+.icon{
+    margin-left: 30px;
+}
+
+.about{
+    margin: 100px;
+}
+
+.hero-content{
+    margin: 100px;
+    position:absolute;
+    top:50%;
+    left:80px;
+    transform:translateY(-50%);
+    color:white;
+    max-width:450px;
+}
+
+.hero-content h1{
+    font-size:64px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:18px;
+    color:#ddd;
+    margin-bottom:30px;
+}
+
+.hero{
+    margin: 100px;
+}
+
+.matn{
+    margin: 100px;
+}
+
+.matn1{
+    margin-top: 100px;
+    margin-left: 150px;
+    margin-bottom: 150px;
+}
+
+.footer {
+    background-color: #333D4B;
+    padding: 60px 20px 30px;
+    text-align: center;
+}
+
+.footerlinklari {
+    margin: 25px 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.linklar a{
+    color: #ddd;
+    text-decoration: none;
+}
+
+.linklar {
+    margin-left: 330px;
+    margin-right: 360px;
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+.linklar a:hover {
+    color: white;
+}
